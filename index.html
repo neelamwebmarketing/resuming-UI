@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>newname — the career mirror for IT students</title>
+  <meta name="description" content="newname shows IT students how ready they are for the role they want, which skills are missing, and what to do next. Colleges see the same picture for every batch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="wordmark" href="#top" aria-label="newname home">
+        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+          <rect x="0" y="0" width="12" height="26" rx="6" fill="#A594FF"/>
+          <rect x="14" y="0" width="12" height="26" rx="6" fill="none" stroke-width="2"/>
+        </svg>
+        newname
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#colleges">For colleges</a>
+        <a href="#recruiters">For recruiters</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a class="btn btn--sm" href="#contact">Book a demo</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section hero" id="top">
+      <div class="container">
+        <h1>Know what you’re missing before a recruiter does.</h1>
+        <p class="lede">newname shows IT students how ready they are for the role they want, which skills are missing, and what to do next. Colleges see the same picture for every batch.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Bring it to your college</a>
+          <a class="btn btn--line" href="#how">See how it works</a>
+        </div>
+
+        <div class="mirror" aria-labelledby="mirror-summary">
+          <div class="mirror__bar">
+            <p class="mirror__sum" id="mirror-summary">One student, mirrored against <b id="role-name">Full Stack Developer</b>: <b id="gap-count">2 gaps</b> to close.</p>
+            <div class="seg" role="group" aria-label="Choose a role" id="roles"></div>
+          </div>
+          <div class="mirror__cols" aria-hidden="true"><span>What you have</span><span>Skill</span><span>What the role asks for</span></div>
+          <div class="mirror__rows" id="mirror-rows"></div>
+          <p class="mirror__key">
+            <span><i style="background:var(--lavender)"></i>Your level</span>
+            <span><i style="border:1.5px solid var(--text)"></i>Role expects</span>
+            <span><i style="background:var(--coral)"></i>Gap worth closing first</span>
+            <span>Sample student. Levels are illustrative; the scoring method is not final.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <h2 class="h2">Four steps from “am I ready?” to an application.</h2>
+        <ol class="timeline">
+          <li><span class="timeline__dot">1</span><h3>See where you stand</h3><p>Pick a role and get one readiness view, with the top gaps written in plain words.</p></li>
+          <li><span class="timeline__dot">2</span><h3>Follow the roadmap</h3><p>Every gap links to a topic. Mark each one as you go, with free resources linked.</p>
+            <div class="states"><span class="state state--done">Done</span><span class="state state--learning">Learning</span><span class="state state--skip">Skip</span></div></li>
+          <li><span class="timeline__dot">3</span><h3>Prove it with a project</h3><p>Submit a GitHub link. An AI overview comes first, then a developer reviews it and leaves feedback.</p></li>
+          <li><span class="timeline__dot">4</span><h3>Apply where you fit</h3><p>Jobs matched to your role, skills and city, with a reason for every match.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="colleges">
+      <div class="container split">
+        <div>
+          <h2 class="h2">For placement cells: every batch, at a glance.</h2>
+          <p class="lede">Know who needs support months before placement season, not in the week interviews start.</p>
+          <dl class="facts">
+            <div><dt>Onboard</dt><dd>Upload one CSV with names, emails, programme and batch, then track who accepted.</dd></div>
+            <div><dt>Filter</dt><dd>By batch, role and readiness.</dd></div>
+            <div><dt>Assign</dt><dd>Create projects and give them to a batch.</dd></div>
+            <div><dt>Report</dt><dd>Download a readiness report for management.</dd></div>
+          </dl>
+        </div>
+        <div class="sheet" role="region" aria-label="Sample batch readiness view">
+          <div class="sheet__head"><strong>B.Tech IT, batch of 2027</strong><span>214 students, sample data</span></div>
+          <div class="dist" aria-hidden="true"><i style="flex:22;background:#E3DEFF"></i><i style="flex:61;background:#C9BEFF"></i><i style="flex:88;background:var(--lavender)"></i><i style="flex:43;background:var(--lavender-deep)"></i></div>
+          <div class="dist__labels"><span>Just starting 22</span><span>Building 61</span><span>Nearly there 88</span><span>Ready 43</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Student</th><th>Role</th><th class="hide-sm">Top gap</th><th class="num">Readiness</th></tr></thead>
+              <tbody id="batch-rows"></tbody>
+            </table>
+          </div>
+          <div class="sheet__head sheet__foot"><span>Bands are illustrative until the scoring method is agreed.</span><a class="btn btn--line btn--sm" href="#contact">Download report</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recruiters">
+      <div class="container split split--center">
+        <div>
+          <h2 class="h2">For recruiters: freshers who can show their work.</h2>
+          <p class="lede">Search by role, skills, readiness, college and city. Every profile shows which projects a developer has reviewed, and you only see students who chose to share.</p>
+          <div class="actions"><a class="btn" href="#contact">Talk to us about hiring</a></div>
+        </div>
+        <article class="candidate" aria-label="Sample candidate profile">
+          <div class="candidate__head"><strong>Aarav Sharma</strong><span>Full Stack, Delhi NCR</span></div>
+          <ul class="skills"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Git</li><li>REST APIs, learning</li></ul>
+          <div class="project"><span>Expense tracker API</span><em>Reviewed by a developer</em></div>
+          <div class="feedback"><b>Your feedback, shared with Aarav</b>Strong API structure. Add tests for the auth routes before the next round.</div>
+          <p class="sample">Sample profile.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <h2 class="h2">Students decide who sees their profile.</h2>
+        <dl class="privacy">
+          <div><dt>Sharing with recruiters is opt-in</dt><dd>A profile only appears in recruiter search when the student turns sharing on.</dd></div>
+          <div><dt>Leaving the college link stops sharing</dt><dd>If a student leaves, their data is no longer shared with the college.</dd></div>
+          <div><dt>Each side sees what it needs</dt><dd>Placement cells see readiness and projects for their own students. Recruiters see shared profiles only.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <h2 class="h2">Bring newname to your IT batch this semester.</h2>
+      <p>We’ll set up a pilot with your placement cell: upload the batch, invite students, and see readiness in the first week.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:hello@newname.in">Book a demo</a>
+        <a class="btn btn--line" href="mailto:hello@newname.in">hello@newname.in</a>
+      </div>
+      <div class="footer-row">
+        <nav aria-label="Footer"><a href="#how">How it works</a><a href="#colleges">For colleges</a><a href="#recruiters">For recruiters</a><a href="#privacy">Privacy</a></nav>
+        <span>First draft. Name, logo, email and data are placeholders.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+/* Brand colour tokens — working palette (provisional until name and logo are final).
+   Brights carry ink text only. Readiness uses lavender, never red/amber/green. */
+
+:root {
+  /* Core */
+  --ink: #17142B;
+  --white: #FFFFFF;
+  --mist: #F6F5FA;
+  --hairline: #E7E5EE;
+  --muted: #5E5A6E;
+
+  /* Signature and supporting */
+  --lavender: #A594FF;      /* brand, "you", career mirror */
+  --lavender-deep: #5B47E0; /* links and focus on light */
+  --coral: #FF8A6B;         /* skill gaps */
+  --sun: #FFD04A;           /* learning, in progress, streaks */
+  --mint: #5ED69B;          /* done, reviewed */
+
+  /* Status (always with an icon and words) */
+  --success: #177A41;
+  --warning: #9A5A00;
+  --error: #C8312B;
+
+  /* Dark base */
+  --night: #100E1C;
+  --night-surface: #1B1830;
+  --night-text: #F3F1FA;
+  --night-muted: #A9A4BD;
+
+  /* Semantic — light mode */
+  --bg: var(--white);
+  --surface: var(--white);
+  --soft: var(--mist);
+  --text: var(--ink);
+  --text-muted: var(--muted);
+  --line: var(--hairline);
+  --line-strong: #CFCBDA;
+  --link: var(--lavender-deep);
+  --btn-bg: var(--ink);
+  --btn-text: var(--white);
+  --on-bright: var(--ink);
+  --inverse-bg: var(--ink);
+  --inverse-text: var(--white);
+  --inverse-muted: #BDB8CE;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--night);
+    --surface: var(--night-surface);
+    --soft: var(--night-surface);
+    --text: var(--night-text);
+    --text-muted: var(--night-muted);
+    --line: rgba(255, 255, 255, .12);
+    --line-strong: rgba(255, 255, 255, .28);
+    --link: var(--lavender);
+    --btn-bg: var(--lavender);
+    --btn-text: var(--ink);
+    --inverse-bg: var(--night-surface);
+    --inverse-text: var(--night-text);
+    --inverse-muted: var(--night-muted);
+    --success: #6EE0A6;
+    --warning: #FFC05C;
+    --error: #FF7A88;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: var(--night);
+  --surface: var(--night-surface);
+  --soft: var(--night-surface);
+  --text: var(--night-text);
+  --text-muted: var(--night-muted);
+  --line: rgba(255, 255, 255, .12);
+  --line-strong: rgba(255, 255, 255, .28);
+  --link: var(--lavender);
+  --btn-bg: var(--lavender);
+  --btn-text: var(--ink);
+  --inverse-bg: var(--night-surface);
+  --inverse-text: var(--night-text);
+  --inverse-muted: var(--night-muted);
+  --success: #6EE0A6;
+  --warning: #FFC05C;
+  --error: #FF7A88;
+  color-scheme: dark;
+}
