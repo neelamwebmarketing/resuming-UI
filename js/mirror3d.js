@@ -76,6 +76,7 @@ function init() {
     }, { passive: true });
   }
 
+  let gap = 0.42;
   const clock = new THREE.Clock();
   let running = false;
   let raf = 0;
@@ -88,6 +89,11 @@ function init() {
     group.rotation.x += ((target.y + Math.cos(t * 0.3) * 0.06) - group.rotation.x) * 0.05;
     group.position.y = Math.sin(t * 0.6) * 0.08;
     glass.rotation.y = Math.sin(t * 0.4) * 0.15;
+    // Scroll: the glass capsule (the role) slides over the lavender one (you).
+    const p = Math.min(1, Math.max(0, window.__mirrorProgress || 0));
+    gap += ((0.42 - p * 0.84) - gap) * 0.08;
+    glass.position.x = gap;
+    glass.position.z = 0.55 + p * 0.25;
     render();
     raf = requestAnimationFrame(loop);
   }

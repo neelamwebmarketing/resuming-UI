@@ -28,6 +28,7 @@ js/mirror3d.js    Three.js hero: lavender capsule (you) and glass capsule (the r
 
 - Animate only transform and opacity; glows are static so nothing repaints while moving.
 - One orchestrated hero intro; sections reveal once as they enter; floating tiles pause off-screen.
+- Scroll-driven moments: the hero drifts away as the glass capsule closes the gap with the lavender one; the statement fills in word by word; How it works pins on screens 900px+ while the line fills and steps light up; the batch chart grows with scroll; the footer wordmark rises. Phones get simple reveals, no pinning.
 - The 3D scene renders only while visible, caps pixel ratio, and falls back to a CSS version without WebGL.
 - `prefers-reduced-motion` turns off all motion and smooth scrolling; content is fully visible without JavaScript.
 
