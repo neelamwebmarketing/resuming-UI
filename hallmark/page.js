@@ -4,6 +4,46 @@ const io = new IntersectionObserver((entries) => entries.forEach((e) => {
 }), { rootMargin: '0px 0px -10% 0px' });
 document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
 
+// The story: four chapters drive one mirror. Sample states only; the scoring method is not final.
+const stage = document.querySelector('.stage');
+if (stage && window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+  document.querySelector('.story').classList.add('is-live');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (s) => stage.querySelector(s);
+  const states = [
+    { score: 48, gap: ['gap', 'Not started'], project: ['No project yet', 'quiet', 'Add a GitHub link'], job: ['quiet', 'Apply on Resuming'], feedback: 'Nothing yet', next: 'Start REST APIs', lit: 'score' },
+    { score: 55, gap: ['done', 'Done'], project: ['No project yet', 'quiet', 'Add a GitHub link'], job: ['quiet', 'Apply on Resuming'], feedback: 'Nothing yet', next: 'Build a project with an API', lit: 'gaps' },
+    { score: 63, gap: ['done', 'Done'], project: ['github.com/example/drive-tracker', 'done', 'Reviewed'], job: ['quiet', 'Apply on Resuming'], feedback: 'Reviewer: add tests for the booking routes.', next: 'Apply to matched jobs', lit: 'project' },
+    { score: 66, gap: ['done', 'Done'], project: ['github.com/example/drive-tracker', 'done', 'Reviewed'], job: ['now', 'Shortlisted'], feedback: 'Recruiter: strong project. Brush up SQL joins.', next: 'Finish SQL joins', lit: 'job' },
+  ];
+  const num = $('[data-score]'), bar = $('[data-scorebar]');
+  const counter = { v: 48 };
+  let current = -1;
+  const setTag = (el, kind, text) => { el.className = 'tag tag--' + kind; el.textContent = text; };
+  const show = (i) => {
+    if (i === current) return;
+    current = i;
+    const s = states[i];
+    stage.dataset.stage = i;
+    if (reduce) { counter.v = s.score; num.textContent = s.score; }
+    else gsap.to(counter, { v: s.score, duration: 0.6, ease: 'power3.out', overwrite: true, onUpdate: () => { num.textContent = Math.round(counter.v); } });
+    bar.style.setProperty('--w', (s.score / 100).toFixed(2));
+    setTag($('[data-gap-tag]'), s.gap[0], s.gap[1]);
+    $('[data-project]').textContent = s.project[0];
+    setTag($('[data-project-tag]'), s.project[1], s.project[2]);
+    setTag($('[data-job-tag]'), s.job[0], s.job[1]);
+    $('[data-feedback]').textContent = s.feedback;
+    $('[data-next]').textContent = s.next;
+    stage.querySelectorAll('[data-zone]').forEach((z) => z.classList.toggle('is-lit', z.dataset.zone === s.lit || (s.lit === 'job' && z.dataset.zone === 'feedback')));
+    document.querySelectorAll('.chapter').forEach((c) => c.classList.toggle('is-active', Number(c.dataset.chapter) === i));
+  };
+  document.querySelectorAll('.chapter').forEach((c) => {
+    ScrollTrigger.create({ trigger: c, start: 'top 55%', end: 'bottom 55%', onToggle: (self) => { if (self.isActive) show(Number(c.dataset.chapter)); } });
+  });
+  show(0);
+}
+
 // Roadmap: count done topics, move the bar and the level.
 const topics = document.querySelector('[data-topics]');
 if (topics) {

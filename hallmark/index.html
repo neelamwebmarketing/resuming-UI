@@ -19,8 +19,8 @@
     <a class="wordmark" href="#main" aria-label="Resuming, back to the top">Resuming</a>
     <nav aria-label="Sections">
       <ul class="nav__links">
+        <li><a href="#story">How it works</a></li>
         <li><a href="#roadmap">Roadmap</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#readers">For colleges</a></li>
       </ul>
     </nav>
@@ -37,44 +37,91 @@
         <p class="hero__lede">A readiness score per role, its gaps, and what to do next.</p>
         <div class="hero__actions">
           <a class="btn" href="#enrol">Bring it to your college</a>
-          <a class="btn btn--quiet" href="#roadmap">Try the student roadmap</a>
+          <a class="btn btn--quiet" href="#story">Watch a mirror change</a>
         </div>
       </div>
+    </div>
+  </section>
 
-      <figure class="mirror" data-slot="hero-mirror" data-kind="product" data-alt="The career mirror for one student, captured from the running product with sample data">
-        <div class="mirror__cell mirror__who">
-          <p class="mlabel">Example student</p>
-          <p class="mirror__role">Full Stack Developer</p>
-          <p class="mmeta">B.Tech IT, third year</p>
-        </div>
-        <div class="mirror__cell mirror__score">
-          <p class="mlabel">Readiness for this role</p>
-          <p class="mirror__num num">62</p>
-          <div class="bar" aria-hidden="true"><span class="bar__fill" style="--w: 0.62"></span></div>
-          <p class="mmeta">Updated after a project review</p>
-        </div>
-        <div class="mirror__cell mirror__gaps">
-          <p class="mlabel">Top gaps</p>
-          <ul class="gaps">
-            <li><span class="tag tag--gap">Not started</span><span>REST APIs</span></li>
-            <li><span class="tag tag--learning">Learning</span><span>SQL joins</span></li>
-            <li><span class="tag tag--gap">Not started</span><span>Docker basics</span></li>
+  <section id="story" class="story" aria-label="One student's mirror, step by step">
+    <div class="container story__grid">
+
+      <div class="story__chapters">
+        <article class="chapter" data-chapter="0">
+          <h2>See where you stand.</h2>
+          <p>One score for the role you chose, and the three gaps holding it back.</p>
+        </article>
+        <article class="chapter" data-chapter="1">
+          <h2>Close a gap on your roadmap.</h2>
+          <p>Mark REST APIs done. The gap clears and your mirror updates.</p>
+        </article>
+        <article class="chapter" data-chapter="2">
+          <h2>Prove it with a reviewed project.</h2>
+          <p>Share a GitHub link. AI reads it first; our developers do the review.</p>
+        </article>
+        <article class="chapter" data-chapter="3">
+          <h2>Apply where you fit.</h2>
+          <p>Each job says where you apply. Recruiter feedback comes back to your mirror.</p>
+        </article>
+      </div>
+
+      <div class="story__stagewrap">
+        <figure class="stage" data-slot="story-stage" data-kind="product" data-alt="The career mirror for one student, captured from the running product with sample data" data-stage="0">
+          <div class="stage__head">
+            <div>
+              <p class="slabel">Example student, B.Tech IT</p>
+              <p class="stage__role">Full Stack Developer</p>
+            </div>
+            <p class="stage__next"><span class="slabel">Next step</span><span data-next>Start REST APIs</span></p>
+          </div>
+
+          <div class="stage__score" data-zone="score">
+            <p class="stage__num num" data-score>48</p>
+            <div class="stage__scoreside">
+              <p class="slabel">Readiness for this role</p>
+              <div class="bar bar--stage" aria-hidden="true"><span class="bar__fill" data-scorebar style="--w: 0.48"></span></div>
+            </div>
+          </div>
+
+          <ul class="stage__rows">
+            <li class="srow" data-zone="gaps">
+              <span class="slabel">Top gaps</span>
+              <span class="srow__val gaps">
+                <span class="gap"><span class="tag tag--gap" data-gap-tag>Not started</span>REST APIs</span>
+                <span class="gap"><span class="tag tag--learning">Learning</span>SQL joins</span>
+                <span class="gap"><span class="tag tag--gap">Not started</span>Docker basics</span>
+              </span>
+            </li>
+            <li class="srow" data-zone="project">
+              <span class="slabel">Project</span>
+              <span class="srow__val">
+                <span class="srow__main" data-project>No project yet</span>
+                <span class="tag tag--quiet" data-project-tag>Add a GitHub link</span>
+              </span>
+            </li>
+            <li class="srow" data-zone="job">
+              <span class="slabel">Jobs</span>
+              <span class="srow__val">
+                <span class="srow__main" data-job>Junior Frontend Developer, Example Labs</span>
+                <span class="tag tag--quiet" data-job-tag>Apply on Resuming</span>
+              </span>
+            </li>
+            <li class="srow srow--note" data-zone="feedback">
+              <span class="slabel">Feedback</span>
+              <span class="srow__val srow__main" data-feedback>Nothing yet</span>
+            </li>
           </ul>
-        </div>
-        <div class="mirror__cell mirror__next">
-          <p class="mlabel">Next step</p>
-          <p class="mirror__step">Start “REST APIs” on your roadmap</p>
-          <a class="mlink" href="#roadmap">Open the roadmap</a>
-        </div>
-        <figcaption class="visually-hidden">Sample data. The readiness formula is not final.</figcaption>
-      </figure>
+          <figcaption class="stage__cap">Sample data. The scoring method is not final.</figcaption>
+        </figure>
+      </div>
+
     </div>
   </section>
 
   <section id="roadmap" class="sec sec--roadmap" aria-labelledby="roadmap-title" data-reveal>
     <div class="container roadmap">
       <div class="roadmap__head">
-        <h2 id="roadmap-title">Each gap opens a roadmap topic.</h2>
+        <h2 id="roadmap-title">Try the roadmap yourself.</h2>
         <p class="sec__lede">Mark a topic done, learning or skipped. Lessons open on free sites like YouTube.</p>
         <div class="progress">
           <p class="progress__count"><span class="num" data-done>3</span> of 7 topics done</p>
@@ -122,59 +169,7 @@
     </div>
   </section>
 
-  <section id="projects" class="sec sec--projects" aria-labelledby="projects-title" data-reveal>
-    <div class="container projects">
-      <figure class="photo" data-slot="projects-photo" data-alt="A student at your college working on a project, photographed with permission">
-        <img src="../images/student-coding.webp" width="640" height="823" loading="lazy" alt="A student writing code on a laptop" style="object-position: 50% 35%">
-      </figure>
-      <div class="projects__body">
-        <h2 id="projects-title">Projects get reviewed by people.</h2>
-        <p class="sec__lede">Share a GitHub link. Our developers review it.</p>
-        <ol class="track" aria-label="Review status">
-          <li class="track__step is-past">Submitted</li>
-          <li class="track__step is-past">In review</li>
-          <li class="track__step is-now" aria-current="step">Reviewed</li>
-        </ol>
-        <dl class="review">
-          <div class="review__row">
-            <dt>Project</dt>
-            <dd><span class="code">github.com/example/drive-tracker</span></dd>
-          </div>
-          <div class="review__row">
-            <dt>First read by AI</dt>
-            <dd>Clear README, no tests yet. A first read, not the review.</dd>
-          </div>
-          <div class="review__row">
-            <dt>Reviewer feedback</dt>
-            <dd>Good structure. Add tests for the booking routes.</dd>
-          </div>
-        </dl>
-        <a class="btn btn--quiet" href="#jobs">Add to resume in one click</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="jobs" class="sec sec--jobs" aria-labelledby="jobs-title" data-reveal>
-    <div class="container">
-      <h2 id="jobs-title">Each job says where you apply.</h2>
-      <table class="jobs">
-        <caption class="visually-hidden">Sample jobs matched to a Full Stack Developer in Delhi</caption>
-        <thead><tr><th scope="col">Role</th><th scope="col">Company</th><th scope="col">Your fit</th><th scope="col">Where you apply</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Junior Frontend Developer</th><td>Example Labs, Vadodara</td><td>Missing REST APIs</td>
-            <td><a class="btn btn--quiet btn--sm" href="#jobs">Apply on Resuming</a></td></tr>
-          <tr><th scope="row">Full Stack Trainee</th><td>Example Systems, Delhi</td><td>Missing Docker basics</td>
-            <td><a class="btn btn--quiet btn--sm" href="#jobs">Apply on company site
-              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></td></tr>
-          <tr><th scope="row">Data Analyst Intern</th><td>Example Analytics, Delhi</td><td>A full match</td>
-            <td><a class="btn btn--quiet btn--sm" href="#jobs">Apply on Resuming</a></td></tr>
-        </tbody>
-      </table>
-      <p class="jobs__note">Applied on a company site? Mark it yourself.</p>
-    </div>
-  </section>
-
-  <section id="readers" class="sec sec--readers" aria-labelledby="readers-title" data-reveal>
+  <section id="readers" class="sec sec--readers sec--ink" aria-labelledby="readers-title" data-reveal>
     <div class="container">
       <h2 id="readers-title">The same record, two more readers.</h2>
       <div class="readers">
@@ -238,19 +233,20 @@
       </form>
     </div>
   </section>
-
 </main>
 
 <footer class="foot">
   <div class="container foot__in">
     <a class="wordmark" href="#main" aria-label="Resuming, back to the top">Resuming</a>
     <p class="foot__line">Career readiness for IT students, through their college.</p>
-    <p class="foot__credits" data-credits>Photograph: AI-generated placeholder. Product views use sample data.</p>
+    <p class="foot__credits" data-credits>Product views use sample data.</p>
   </div>
 </footer>
 
 <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
 <script src="page.js"></script>
 </body>
 </html>

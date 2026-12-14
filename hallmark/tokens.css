@@ -12,9 +12,9 @@
   --color-ink: oklch(20.8% 0.045 288); --color-ink-2: oklch(31% 0.05 288); --color-muted: oklch(47.9% 0.032 294);
   --color-rule: oklch(90.5% 0.013 294);
   --color-accent: oklch(51.6% 0.221 281); --color-accent-ink: oklch(99.3% 0.003 290); --color-focus: oklch(52% 0.21 281);
-  --color-field: oklch(93.5% 0.035 290); --color-lav: oklch(72.6% 0.152 289);
+  --color-on-ink-2: oklch(82% 0.03 290); --color-on-ink-rule: oklch(40% 0.05 288); --color-field: oklch(93.5% 0.035 290); --color-lav: oklch(72.6% 0.152 289);
   --color-gap: oklch(75.6% 0.149 36); --color-learning: oklch(87.6% 0.154 89); --color-done: oklch(79.2% 0.138 159);
   --font-display: "Clash Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: "Switzer", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body); --font-code: ui-monospace, "SF Mono", Menlo, monospace;
-  --radius-card: 14px; --radius-inner: 8px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --shadow-tab: 0 1px 2px oklch(20% 0.04 288 / 0.08);
+  --radius-card: 14px; --radius-inner: 8px; --radius-stage: 28px; --radius-band: 40px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --shadow-stage: 0 24px 60px -24px oklch(25% 0.09 288 / 0.45); --shadow-tab: 0 1px 2px oklch(20% 0.04 288 / 0.08);
   --tracking-display: -0.025em;
 }
