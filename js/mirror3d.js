@@ -1,4 +1,4 @@
-// A small Three.js "mirror": the logo's two capsules — solid lavender (you)
+// Footer brand moment. A small Three.js "mirror": the logo's two capsules — solid lavender (you)
 // and glass (the role you are reaching for). Lightweight by design: one scene,
 // capped pixel ratio, renders only while visible, static for reduced motion.
 import * as THREE from 'three';
@@ -91,7 +91,7 @@ function init() {
     glass.rotation.y = Math.sin(t * 0.4) * 0.15;
     // Scroll: the glass capsule (the role) slides over the lavender one (you).
     const p = Math.min(1, Math.max(0, window.__mirrorProgress || 0));
-    gap += ((0.42 - p * 0.84) - gap) * 0.08;
+    gap += ((0.42 - p * 0.36) - gap) * 0.08;
     glass.position.x = gap;
     glass.position.z = 0.55 + p * 0.25;
     render();

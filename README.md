@@ -21,7 +21,8 @@ index.html        Page markup
 css/tokens.css    Brand colour tokens (light and dark mode)
 css/styles.css    Layout and components
 js/main.js        Motion: one hero intro timeline, word reveals, batched card reveals, Lenis smooth scroll
-js/mirror3d.js    Three.js hero: lavender capsule (you) and glass capsule (the role)
+js/mirror3d.js    Three.js footer brand moment: lavender capsule (you) and glass capsule (the role)
+images/           Campus and lifestyle photos (AI-generated placeholders, replace with real college photos)
 ```
 
 ## Motion rules
@@ -56,3 +57,4 @@ Rules: brights carry ink text only; readiness never uses red/amber/green; dark m
 - Final brand name, logo and domain (all placeholders).
 - Readiness scoring method is not final: all numbers on the page are sample data.
 - Real contact address and demo booking flow.
+- Replace the AI-generated placeholder photos in `images/` with real photos of students (with their consent).

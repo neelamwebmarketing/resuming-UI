@@ -35,34 +35,55 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="in hero__in">
-        <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
-
-        <div class="orb" id="orb" aria-hidden="true">
-          <div class="orb__fallback"><span></span><span></span></div>
+        <div class="hero__copy">
+          <h1 class="hero__title"><span class="line">Know where you <span class="pill">stand</span>.</span></h1>
+          <p class="hero__lede">The career mirror for IT students. See how ready you are for your role, close the gaps that matter, and prove it with reviewed projects.</p>
+          <div class="ctas"><a class="btn" href="#contact">Bring it to your college</a><a class="btn ghost" href="#how">See how it works</a></div>
         </div>
 
-        <div class="tile t1" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30"><rect x="3" y="3" width="24" height="24" rx="7" fill="#5ED69B"/><path d="M10 16l4 4 7-9" stroke="#17142B" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="tile t2" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="11" fill="#FFD04A"/><path d="M14 8v6l4 3" stroke="#17142B" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
-        <div class="tile chip t3" aria-hidden="true"><i></i>Project reviewed</div>
+        <div class="stage">
+          <figure class="photo photo--l"><img src="images/student-coding.webp" alt="A student coding on a laptop in a college computer lab" width="640" height="823"></figure>
+          <figure class="photo photo--r"><img src="images/student-library.webp" alt="A student smiling in a college library with her laptop" width="640" height="823"></figure>
+          <figure class="photo photo--b"><img src="images/students-steps.webp" alt="Two students reviewing code together on campus steps" width="640" height="823"></figure>
+          <span class="callout callout--l"><i style="background:var(--mint)"></i>Project reviewed</span>
+          <span class="callout callout--r"><i style="background:var(--lavender)"></i>Readiness up 6</span>
+          <span class="callout callout--b"><i style="background:var(--sun)"></i>Shortlisted by a recruiter</span>
 
-        <h1 class="hero__title">
-          <span class="line">Know where</span>
-          <span class="line line--2">you <span class="pill">stand</span>.</span>
-        </h1>
-
-        <div class="hero__sub">
-          <p class="hero__tag">The career mirror for IT students.</p>
-          <div class="hero__side">
-            <p>See how ready you are for your role, close the gaps that matter, and prove it with reviewed projects. Brought to students through their college.</p>
-            <div class="ctas"><a class="btn" href="#contact">Bring it to your college</a><a class="btn ghost" href="#how">See how it works</a></div>
+          <div class="app" aria-label="Preview of the student dashboard, with sample data">
+            <div class="app__bar" aria-hidden="true"><i></i><i></i><i></i><span>app.newname.in</span></div>
+            <div class="app__body">
+              <aside class="app__nav" aria-hidden="true"><b>newname</b><span class="on">Home</span><span>Career mirror</span><span>Roadmap</span><span>Projects</span><span>Jobs</span></aside>
+              <div class="app__main">
+                <div class="app__mirror">
+                  <p>Readiness, Full Stack Developer</p>
+                  <p class="app__num"><span class="count" data-to="62">62</span><sup>%</sup></p>
+                  <div class="track" aria-hidden="true"><b class="grow" style="--w:.62"></b></div>
+                  <p class="app__note">Sample student. Scoring method not final.</p>
+                </div>
+                <div class="app__gaps">
+                  <p class="app__h">Top gaps</p>
+                  <div class="row">REST APIs<span class="chip-s" style="background:var(--coral)">Gap</span></div>
+                  <div class="row">Testing<span class="chip-s" style="background:var(--coral)">Gap</span></div>
+                  <div class="row">Node.js<span class="chip-s" style="background:var(--sun)">Learning</span></div>
+                  <div class="row">Git basics<span class="chip-s" style="background:var(--mint)">Done</span></div>
+                </div>
+                <div class="app__jobs">
+                  <p class="app__h">Jobs for you</p>
+                  <div class="row">Junior Full Stack Developer<span class="chip-s" style="background:var(--lavender)">Apply on newname</span></div>
+                  <div class="row">Trainee Web Developer<span class="chip-s chip-s--line">Company site ↗</span></div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
+        <p class="hero__credit">Photos are AI-generated placeholders until real student photos are available.</p>
       </div>
     </section>
 
     <section class="state" aria-label="Why it matters">
       <div class="in">
         <p class="statement">Most students find out what they’re missing in the interview room. newname shows them in second year, while there’s still time to fix it.</p>
+        <figure class="wide"><img src="images/campus-walk.webp" alt="Students walking together on a college campus" width="1024" height="755" loading="lazy"></figure>
       </div>
     </section>
 
@@ -170,7 +191,10 @@
         <div><b>Social</b><span>LinkedIn</span><span>Instagram</span></div>
         <div class="cta"><b>Bring the career mirror to your students.</b><div><a class="btn sm" href="mailto:hello@newname.in">Book a demo</a></div></div>
       </div>
-      <p class="word" aria-hidden="true"><span>newname</span><i>.</i></p>
+      <div class="brand">
+        <p class="word" aria-hidden="true"><span>newname</span><i>.</i></p>
+        <div class="orb" id="orb" aria-hidden="true"><div class="orb__fallback"><span></span><span></span></div></div>
+      </div>
       <div class="legal"><span>First draft. Name, email, logo and data are placeholders.</span><span>Privacy · Terms</span></div>
     </div>
   </footer>

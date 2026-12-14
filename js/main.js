@@ -45,34 +45,33 @@
     // ── 1. Hero: one orchestrated page-load sequence ─────────────────────
     const intro = gsap.timeline({ defaults: { ease, duration: 1.2 } });
     intro
-      .from('.rings i', { scale: 0.86, autoAlpha: 0, stagger: 0.08, duration: 1.8 }, 0)
-      .from('.hero__title .line', { y: 48, autoAlpha: 0, stagger: 0.12 }, 0.1)
-      .from('.hero__title .pill', { rotation: -16, scale: 0.78, autoAlpha: 0, ease: 'back.out(1.8)', duration: 1 }, 0.5)
-      .from('#orb', { y: 40, autoAlpha: 0, duration: 1.4 }, 0.35)
-      .from('.hero__sub > *', { y: 24, autoAlpha: 0, stagger: 0.1, duration: 1 }, 0.65)
-      .from('.tile', { y: 28, scale: 0.9, autoAlpha: 0, stagger: 0.08, duration: 1 }, 0.75);
+      .from('.hero__title .line', { y: 40, autoAlpha: 0 }, 0.05)
+      .from('.hero__title .pill', { rotation: -16, scale: 0.78, autoAlpha: 0, ease: 'back.out(1.8)', duration: 1 }, 0.4)
+      .from('.hero__lede, .hero__copy .ctas', { y: 20, autoAlpha: 0, stagger: 0.1, duration: 1 }, 0.35)
+      .from('.app', { y: 80, scale: 0.94, autoAlpha: 0, duration: 1.5 }, 0.5)
+      .from('.photo', { y: 50, scale: 0.9, autoAlpha: 0, stagger: 0.12, duration: 1.3 }, 0.8)
+      .from('.callout', { y: 16, scale: 0.85, autoAlpha: 0, stagger: 0.12, ease: 'back.out(1.6)', duration: 0.9 }, 1.15);
 
-    // Gentle float on the tiles (uses y), paused when the hero is off-screen.
+    // Callouts float gently once the intro is done; paused off-screen.
     const float = gsap.timeline({ paused: true });
-    gsap.utils.toArray('.tile').forEach((el, i) => {
-      float.to(el, { y: -10, duration: 2.6 + i * 0.5, ease: 'sine.inOut', yoyo: true, repeat: -1 }, i * 0.4);
+    gsap.utils.toArray('.callout').forEach((el, i) => {
+      float.to(el, { y: -8, duration: 2.4 + i * 0.5, ease: 'sine.inOut', yoyo: true, repeat: -1 }, i * 0.4);
     });
     intro.eventCallback('onComplete', () => float.play());
 
-    // Hero exit, scrubbed to scroll. Uses yPercent so it never fights the float (y).
-    // It also tells the 3D mirror how far we've scrolled: the glass capsule
-    // closes the gap with the lavender one — the product's idea, in motion.
+    // Scroll: photos drift outward at different speeds (depth), the dashboard
+    // settles. yPercent/xPercent keep it independent of the intro's y.
     gsap.timeline({
       scrollTrigger: {
         trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 1,
-        onUpdate: (self) => { window.__mirrorProgress = self.progress; },
         onToggle: (self) => (self.isActive && intro.progress() === 1 ? float.play() : float.pause()),
       },
     })
-      .to('.rings', { scale: 1.1, yPercent: 10, ease: 'none' }, 0)
-      .to('.hero__title', { yPercent: -18, ease: 'none' }, 0)
-      .to('.hero__sub', { yPercent: -40, autoAlpha: 0, ease: 'none' }, 0)
-      .to('.tile', { yPercent: -120, autoAlpha: 0, ease: 'none', stagger: 0.04 }, 0);
+      .to('.photo--l', { xPercent: -18, yPercent: -14, ease: 'none' }, 0)
+      .to('.photo--r', { xPercent: 18, yPercent: -24, ease: 'none' }, 0)
+      .to('.photo--b', { yPercent: -30, ease: 'none' }, 0)
+      .to('.app', { yPercent: -6, ease: 'none' }, 0)
+      .to('.hero__copy', { yPercent: -20, autoAlpha: 0.2, ease: 'none' }, 0);
 
     // ── 2. Statement: words fill in from faint to full as you read ───────
     if (SplitText) {
@@ -82,6 +81,9 @@
         scrollTrigger: { trigger: '.statement', start: 'top 80%', end: 'bottom 40%', scrub: true },
       });
     }
+
+    // Campus photo: slow parallax inside its rounded frame.
+    gsap.fromTo('.wide img', { yPercent: -12 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '.wide', start: 'top bottom', end: 'bottom top', scrub: 1 } });
 
     // ── 3. How it works ──────────────────────────────────────────────────
     const mm = gsap.matchMedia();
@@ -131,20 +133,26 @@
     document.querySelectorAll('.count').forEach((el) => {
       const to = Number(el.dataset.to) || 0;
       const o = { v: 0 };
-      gsap.to(o, {
-        v: to, duration: 1.6, ease: 'power3.out',
-        scrollTrigger: { trigger: el, start: 'top 85%', once: true },
-        onUpdate: () => { el.textContent = Math.round(o.v); },
-      });
+      const vars = { v: to, duration: 1.6, ease: 'power3.out', onUpdate: () => { el.textContent = Math.round(o.v); } };
+      if (el.closest('.hero')) { el.textContent = '0'; intro.to(o, vars, 1.1); }
+      else gsap.to(o, { ...vars, scrollTrigger: { trigger: el, start: 'top 85%', once: true } });
     });
-    gsap.from('.track .grow', { scaleX: 0, duration: 1.4, ease, scrollTrigger: { trigger: '.track', start: 'top 90%', once: true } });
+    gsap.utils.toArray('.track .grow').forEach((el) => {
+      const w = parseFloat(getComputedStyle(el).getPropertyValue('--w')) || 1;
+      if (el.closest('.hero')) intro.fromTo(el, { scaleX: 0 }, { scaleX: w, duration: 1.4 }, 1.1);
+      else gsap.fromTo(el, { scaleX: 0 }, { scaleX: w, duration: 1.4, ease, scrollTrigger: { trigger: el, start: 'top 95%', once: true } });
+    });
     // The batch chart grows with the scroll, so readers watch the spread form.
     gsap.fromTo('.bars i', { scaleY: 0 }, {
       scaleY: 1, ease: 'none', stagger: 0.08,
       scrollTrigger: { trigger: '.bars', start: 'top 92%', end: 'top 45%', scrub: 1 },
     });
 
-    // ── 7. Footer wordmark rises with the last bit of scroll ────────────
+    // ── 7. Footer: wordmark rises; the 3D glass capsule closes the gap ───
+    ScrollTrigger.create({
+      trigger: '.foot', start: 'top bottom', end: 'bottom bottom', scrub: true,
+      onUpdate: (self) => { window.__mirrorProgress = self.progress; },
+    });
     gsap.fromTo('.word span, .word i', { yPercent: 100 }, {
       yPercent: 0, ease: 'none', stagger: 0.06,
       scrollTrigger: { trigger: '.word', start: 'top 100%', end: 'bottom 95%', scrub: 1 },
