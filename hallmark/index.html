@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resuming: a career mirror for every IT student</title>
+<meta name="description" content="Resuming shows each IT student a readiness score for their chosen role, the gaps behind it and the next step, through their college.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@600&f[]=switzer@400,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav__in">
+    <a class="wordmark" href="#main" aria-label="Resuming, back to the top">Resuming</a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#readers">For colleges</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--quiet nav__cta" href="#enrol">Bring it to your college</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <h1 id="hero-title" class="hero__title">A career mirror for every IT student.</h1>
+      <div class="hero__side">
+        <p class="hero__lede">A readiness score per role, its gaps, and what to do next.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#enrol">Bring it to your college</a>
+          <a class="btn btn--quiet" href="#roadmap">Try the student roadmap</a>
+        </div>
+      </div>
+
+      <figure class="mirror" data-slot="hero-mirror" data-kind="product" data-alt="The career mirror for one student, captured from the running product with sample data">
+        <div class="mirror__cell mirror__who">
+          <p class="mlabel">Example student</p>
+          <p class="mirror__role">Full Stack Developer</p>
+          <p class="mmeta">B.Tech IT, third year</p>
+        </div>
+        <div class="mirror__cell mirror__score">
+          <p class="mlabel">Readiness for this role</p>
+          <p class="mirror__num num">62</p>
+          <div class="bar" aria-hidden="true"><span class="bar__fill" style="--w: 0.62"></span></div>
+          <p class="mmeta">Updated after a project review</p>
+        </div>
+        <div class="mirror__cell mirror__gaps">
+          <p class="mlabel">Top gaps</p>
+          <ul class="gaps">
+            <li><span class="tag tag--gap">Not started</span><span>REST APIs</span></li>
+            <li><span class="tag tag--learning">Learning</span><span>SQL joins</span></li>
+            <li><span class="tag tag--gap">Not started</span><span>Docker basics</span></li>
+          </ul>
+        </div>
+        <div class="mirror__cell mirror__next">
+          <p class="mlabel">Next step</p>
+          <p class="mirror__step">Start “REST APIs” on your roadmap</p>
+          <a class="mlink" href="#roadmap">Open the roadmap</a>
+        </div>
+        <figcaption class="visually-hidden">Sample data. The readiness formula is not final.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="roadmap" class="sec sec--roadmap" aria-labelledby="roadmap-title" data-reveal>
+    <div class="container roadmap">
+      <div class="roadmap__head">
+        <h2 id="roadmap-title">Each gap opens a roadmap topic.</h2>
+        <p class="sec__lede">Mark a topic done, learning or skipped. Lessons open on free sites like YouTube.</p>
+        <div class="progress">
+          <p class="progress__count"><span class="num" data-done>3</span> of 7 topics done</p>
+          <div class="bar bar--lg" aria-hidden="true"><span class="bar__fill" data-bar style="--w: 0.43"></span></div>
+          <p class="progress__level">Level <span class="num" data-level>2</span>, Full Stack Developer</p>
+        </div>
+      </div>
+      <ol class="topics" data-topics>
+        <li class="topic"><span class="topic__name">HTML and CSS</span>
+          <fieldset class="seg"><legend class="visually-hidden">HTML and CSS</legend>
+            <input type="radio" name="t1" id="t1d" value="done" checked><label for="t1d">Done</label>
+            <input type="radio" name="t1" id="t1l" value="learning"><label for="t1l">Learning</label>
+            <input type="radio" name="t1" id="t1s" value="skip"><label for="t1s">Skip</label></fieldset></li>
+        <li class="topic"><span class="topic__name">JavaScript basics</span>
+          <fieldset class="seg"><legend class="visually-hidden">JavaScript basics</legend>
+            <input type="radio" name="t2" id="t2d" value="done" checked><label for="t2d">Done</label>
+            <input type="radio" name="t2" id="t2l" value="learning"><label for="t2l">Learning</label>
+            <input type="radio" name="t2" id="t2s" value="skip"><label for="t2s">Skip</label></fieldset></li>
+        <li class="topic"><span class="topic__name">Git and GitHub</span>
+          <fieldset class="seg"><legend class="visually-hidden">Git and GitHub</legend>
+            <input type="radio" name="t3" id="t3d" value="done" checked><label for="t3d">Done</label>
+            <input type="radio" name="t3" id="t3l" value="learning"><label for="t3l">Learning</label>
+            <input type="radio" name="t3" id="t3s" value="skip"><label for="t3s">Skip</label></fieldset></li>
+        <li class="topic"><span class="topic__name">React</span>
+          <fieldset class="seg"><legend class="visually-hidden">React</legend>
+            <input type="radio" name="t4" id="t4d" value="done"><label for="t4d">Done</label>
+            <input type="radio" name="t4" id="t4l" value="learning" checked><label for="t4l">Learning</label>
+            <input type="radio" name="t4" id="t4s" value="skip"><label for="t4s">Skip</label></fieldset></li>
+        <li class="topic topic--next"><span class="topic__name">REST APIs <span class="tag tag--gap">Your top gap</span></span>
+          <fieldset class="seg"><legend class="visually-hidden">REST APIs</legend>
+            <input type="radio" name="t5" id="t5d" value="done"><label for="t5d">Done</label>
+            <input type="radio" name="t5" id="t5l" value="learning"><label for="t5l">Learning</label>
+            <input type="radio" name="t5" id="t5s" value="skip"><label for="t5s">Skip</label></fieldset></li>
+        <li class="topic"><span class="topic__name">SQL joins</span>
+          <fieldset class="seg"><legend class="visually-hidden">SQL joins</legend>
+            <input type="radio" name="t6" id="t6d" value="done"><label for="t6d">Done</label>
+            <input type="radio" name="t6" id="t6l" value="learning" checked><label for="t6l">Learning</label>
+            <input type="radio" name="t6" id="t6s" value="skip"><label for="t6s">Skip</label></fieldset></li>
+        <li class="topic"><span class="topic__name">Docker basics</span>
+          <fieldset class="seg"><legend class="visually-hidden">Docker basics</legend>
+            <input type="radio" name="t7" id="t7d" value="done"><label for="t7d">Done</label>
+            <input type="radio" name="t7" id="t7l" value="learning"><label for="t7l">Learning</label>
+            <input type="radio" name="t7" id="t7s" value="skip"><label for="t7s">Skip</label></fieldset></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="projects" class="sec sec--projects" aria-labelledby="projects-title" data-reveal>
+    <div class="container projects">
+      <figure class="photo" data-slot="projects-photo" data-alt="A student at your college working on a project, photographed with permission">
+        <img src="../images/student-coding.webp" width="640" height="823" loading="lazy" alt="A student writing code on a laptop" style="object-position: 50% 35%">
+      </figure>
+      <div class="projects__body">
+        <h2 id="projects-title">Projects get reviewed by people.</h2>
+        <p class="sec__lede">Share a GitHub link. Our developers review it.</p>
+        <ol class="track" aria-label="Review status">
+          <li class="track__step is-past">Submitted</li>
+          <li class="track__step is-past">In review</li>
+          <li class="track__step is-now" aria-current="step">Reviewed</li>
+        </ol>
+        <dl class="review">
+          <div class="review__row">
+            <dt>Project</dt>
+            <dd><span class="code">github.com/example/drive-tracker</span></dd>
+          </div>
+          <div class="review__row">
+            <dt>First read by AI</dt>
+            <dd>Clear README, no tests yet. A first read, not the review.</dd>
+          </div>
+          <div class="review__row">
+            <dt>Reviewer feedback</dt>
+            <dd>Good structure. Add tests for the booking routes.</dd>
+          </div>
+        </dl>
+        <a class="btn btn--quiet" href="#jobs">Add to resume in one click</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs" class="sec sec--jobs" aria-labelledby="jobs-title" data-reveal>
+    <div class="container">
+      <h2 id="jobs-title">Each job says where you apply.</h2>
+      <table class="jobs">
+        <caption class="visually-hidden">Sample jobs matched to a Full Stack Developer in Delhi</caption>
+        <thead><tr><th scope="col">Role</th><th scope="col">Company</th><th scope="col">Your fit</th><th scope="col">Where you apply</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Junior Frontend Developer</th><td>Example Labs, Vadodara</td><td>Missing REST APIs</td>
+            <td><a class="btn btn--quiet btn--sm" href="#jobs">Apply on Resuming</a></td></tr>
+          <tr><th scope="row">Full Stack Trainee</th><td>Example Systems, Delhi</td><td>Missing Docker basics</td>
+            <td><a class="btn btn--quiet btn--sm" href="#jobs">Apply on company site
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a></td></tr>
+          <tr><th scope="row">Data Analyst Intern</th><td>Example Analytics, Delhi</td><td>A full match</td>
+            <td><a class="btn btn--quiet btn--sm" href="#jobs">Apply on Resuming</a></td></tr>
+        </tbody>
+      </table>
+      <p class="jobs__note">Applied on a company site? Mark it yourself.</p>
+    </div>
+  </section>
+
+  <section id="readers" class="sec sec--readers" aria-labelledby="readers-title" data-reveal>
+    <div class="container">
+      <h2 id="readers-title">The same record, two more readers.</h2>
+      <div class="readers">
+        <div class="reader reader--college">
+          <h3>Placement cell</h3>
+          <p class="panel__lede">Who needs support, by batch or role.</p>
+          <table class="grid-table">
+            <thead><tr><th scope="col">Student</th><th scope="col">Role</th><th scope="col" class="r">Readiness</th><th scope="col">Top gap</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Student A</th><td data-label="Role">Full Stack</td><td class="r num" data-label="Readiness">62</td><td data-label="Top gap">REST APIs</td></tr>
+              <tr><th scope="row">Student B</th><td data-label="Role">Data Analyst</td><td class="r num" data-label="Readiness">48</td><td data-label="Top gap">Power BI</td></tr>
+              <tr><th scope="row">Student C</th><td data-label="Role">ML Engineer</td><td class="r num" data-label="Readiness">35</td><td data-label="Top gap">Python basics</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="reader reader--recruiter">
+          <h3>Recruiter</h3>
+          <p class="panel__lede">Only students who share their profile.</p>
+          <table class="grid-table">
+            <thead><tr><th scope="col">Student</th><th scope="col">Proof</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Student A</th><td data-label="Proof"><span class="tag tag--done">2 reviewed</span></td><td data-label="Status">Shortlisted</td></tr>
+              <tr><th scope="row">Student D</th><td data-label="Proof"><span class="tag tag--done">1 reviewed</span></td><td data-label="Status">Applied</td></tr>
+              <tr><th scope="row">Student E</th><td data-label="Proof"><span class="tag tag--learning">In review</span></td><td data-label="Status">Feedback sent</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="enrol" class="sec sec--enrol" aria-labelledby="enrol-title" data-reveal>
+    <div class="container enrol">
+      <div class="enrol__csv">
+        <h2 id="enrol-title">Start with one batch.</h2>
+        <p class="sec__lede">Upload a CSV. Students join from their invite, college details filled in.</p>
+        <table class="csv">
+          <thead><tr><th scope="col">name</th><th scope="col" class="hide-s">email</th><th scope="col" class="hide-s">programme</th><th scope="col">batch</th><th scope="col">Invite</th></tr></thead>
+          <tbody>
+            <tr><td>Example A</td><td class="hide-s">a@example.com</td><td class="hide-s">B.Tech IT</td><td class="num">2027</td><td><span class="tag tag--done">Accepted</span></td></tr>
+            <tr><td>Example B</td><td class="hide-s">b@example.com</td><td class="hide-s">BCA</td><td class="num">2027</td><td><span class="tag tag--learning">Pending</span></td></tr>
+            <tr><td>Example C</td><td class="hide-s">c@example.com</td><td class="hide-s">B.Tech IT</td><td class="num">2027</td><td><span class="tag tag--done">Accepted</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <form class="enquiry" data-endpoint="" novalidate>
+        <div class="field">
+          <label for="college">College name</label>
+          <input id="college" name="college" type="text" autocomplete="organization" required>
+        </div>
+        <div class="field">
+          <label for="email">Your work email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="size">Students in the batch <span class="opt">(optional)</span></label>
+          <input id="size" name="size" type="number" inputmode="numeric" min="1">
+        </div>
+        <button class="btn btn--wide" type="submit">Bring it to your college</button>
+        <p class="enquiry__help" id="enquiry-help" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <a class="wordmark" href="#main" aria-label="Resuming, back to the top">Resuming</a>
+    <p class="foot__line">Career readiness for IT students, through their college.</p>
+    <p class="foot__credits" data-credits>Photograph: AI-generated placeholder. Product views use sample data.</p>
+  </div>
+</footer>
+
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script src="page.js"></script>
+</body>
+</html>
