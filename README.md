@@ -1,11 +1,12 @@
 # Resuming website — first draft
 
 Marketing website for the career-readiness platform for IT students (working brand name: `newname`).
-Static HTML, CSS and JavaScript. No build step.
+Static HTML, CSS and JavaScript. No build step. Libraries load from jsDelivr:
+GSAP 3.13 (with ScrollTrigger and SplitText), Lenis 1.3 for smooth scrolling, and Three.js 0.170 for the hero mirror.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the folder:
+Serve the folder (the Three.js module needs http, not file://):
 
 ```bash
 npx serve .
@@ -19,8 +20,16 @@ python3 -m http.server 8000
 index.html        Page markup
 css/tokens.css    Brand colour tokens (light and dark mode)
 css/styles.css    Layout and components
-js/main.js        Career mirror demo and sample batch table
+js/main.js        Motion: one hero intro timeline, word reveals, batched card reveals, Lenis smooth scroll
+js/mirror3d.js    Three.js hero: lavender capsule (you) and glass capsule (the role)
 ```
+
+## Motion rules
+
+- Animate only transform and opacity; glows are static so nothing repaints while moving.
+- One orchestrated hero intro; sections reveal once as they enter; floating tiles pause off-screen.
+- The 3D scene renders only while visible, caps pixel ratio, and falls back to a CSS version without WebGL.
+- `prefers-reduced-motion` turns off all motion and smooth scrolling; content is fully visible without JavaScript.
 
 ## Brand palette (working, provisional)
 

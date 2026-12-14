@@ -4,146 +4,176 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>newname — the career mirror for IT students</title>
-  <meta name="description" content="newname shows IT students how ready they are for the role they want, which skills are missing, and what to do next. Colleges see the same picture for every batch.">
+  <meta name="description" content="newname shows IT students how ready they are for the role they want, which skills are missing, and what to do next. Brought to students through their college.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container">
-      <a class="wordmark" href="#top" aria-label="newname home">
-        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
-          <rect x="0" y="0" width="12" height="26" rx="6" fill="#A594FF"/>
-          <rect x="14" y="0" width="12" height="26" rx="6" fill="none" stroke-width="2"/>
-        </svg>
+  <header class="top">
+    <div class="in">
+      <a class="logo" href="#top" aria-label="newname home">
+        <svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><rect x="0" y="0" width="12" height="26" rx="6" fill="#A594FF"/><rect x="14" y="1" width="11" height="24" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
         newname
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <nav aria-label="Main">
         <a href="#how">How it works</a>
         <a href="#colleges">For colleges</a>
         <a href="#recruiters">For recruiters</a>
-        <a href="#privacy">Privacy</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn--sm" href="#contact">Book a demo</a>
+      <a class="btn ghost sm" href="#contact">Partner with us</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="section hero" id="top">
-      <div class="container">
-        <h1>Know what you’re missing before a recruiter does.</h1>
-        <p class="lede">newname shows IT students how ready they are for the role they want, which skills are missing, and what to do next. Colleges see the same picture for every batch.</p>
-        <div class="actions">
-          <a class="btn" href="#contact">Bring it to your college</a>
-          <a class="btn btn--line" href="#how">See how it works</a>
+    <section class="hero" id="top">
+      <div class="in hero__in">
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <div class="orb" id="orb" aria-hidden="true">
+          <div class="orb__fallback"><span></span><span></span></div>
         </div>
 
-        <div class="mirror" aria-labelledby="mirror-summary">
-          <div class="mirror__bar">
-            <p class="mirror__sum" id="mirror-summary">One student, mirrored against <b id="role-name">Full Stack Developer</b>: <b id="gap-count">2 gaps</b> to close.</p>
-            <div class="seg" role="group" aria-label="Choose a role" id="roles"></div>
+        <div class="tile t1" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30"><rect x="3" y="3" width="24" height="24" rx="7" fill="#5ED69B"/><path d="M10 16l4 4 7-9" stroke="#17142B" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="tile t2" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="11" fill="#FFD04A"/><path d="M14 8v6l4 3" stroke="#17142B" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></div>
+        <div class="tile chip t3" aria-hidden="true"><i></i>Project reviewed</div>
+
+        <h1 class="hero__title">
+          <span class="line">Know where</span>
+          <span class="line line--2">you <span class="pill">stand</span>.</span>
+        </h1>
+
+        <div class="hero__sub">
+          <p class="hero__tag">The career mirror for IT students.</p>
+          <div class="hero__side">
+            <p>See how ready you are for your role, close the gaps that matter, and prove it with reviewed projects. Brought to students through their college.</p>
+            <div class="ctas"><a class="btn" href="#contact">Bring it to your college</a><a class="btn ghost" href="#how">See how it works</a></div>
           </div>
-          <div class="mirror__cols" aria-hidden="true"><span>What you have</span><span>Skill</span><span>What the role asks for</span></div>
-          <div class="mirror__rows" id="mirror-rows"></div>
-          <p class="mirror__key">
-            <span><i style="background:var(--lavender)"></i>Your level</span>
-            <span><i style="border:1.5px solid var(--text)"></i>Role expects</span>
-            <span><i style="background:var(--coral)"></i>Gap worth closing first</span>
-            <span>Sample student. Levels are illustrative; the scoring method is not final.</span>
-          </p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="how">
-      <div class="container">
-        <h2 class="h2">Four steps from “am I ready?” to an application.</h2>
-        <ol class="timeline">
-          <li><span class="timeline__dot">1</span><h3>See where you stand</h3><p>Pick a role and get one readiness view, with the top gaps written in plain words.</p></li>
-          <li><span class="timeline__dot">2</span><h3>Follow the roadmap</h3><p>Every gap links to a topic. Mark each one as you go, with free resources linked.</p>
-            <div class="states"><span class="state state--done">Done</span><span class="state state--learning">Learning</span><span class="state state--skip">Skip</span></div></li>
-          <li><span class="timeline__dot">3</span><h3>Prove it with a project</h3><p>Submit a GitHub link. An AI overview comes first, then a developer reviews it and leaves feedback.</p></li>
-          <li><span class="timeline__dot">4</span><h3>Apply where you fit</h3><p>Jobs matched to your role, skills and city, with a reason for every match.</p></li>
+    <section class="how" id="how">
+      <div class="in">
+        <h2 class="split">How it <span class="pill pill--coral">works</span></h2>
+        <p class="lead">Four steps, one loop. Every topic finished and every project reviewed shows up in the mirror.</p>
+        <ol class="steps reveal-group">
+          <li class="step reveal"><span class="dot"><i style="background:var(--lavender)"></i></span><b>Step 1</b><h3>See where you stand</h3><p>One readiness view for your chosen IT role, with the top gaps in plain words.</p></li>
+          <li class="step reveal"><span class="dot"><i style="background:var(--sun)"></i></span><b>Step 2</b><h3>Follow your roadmap</h3><p>Mark topics Done, Learning or Skip, with free resources for each.</p></li>
+          <li class="step reveal"><span class="dot"><i style="background:var(--coral)"></i></span><b>Step 3</b><h3>Prove it with projects</h3><p>Submit a GitHub link. Developers review it and leave real feedback.</p></li>
+          <li class="step reveal"><span class="dot"><i style="background:var(--mint)"></i></span><b>Step 4</b><h3>Apply with confidence</h3><p>Jobs matched to your role, with a clear reason why you fit.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="section section--soft" id="colleges">
-      <div class="container split">
-        <div>
-          <h2 class="h2">For placement cells: every batch, at a glance.</h2>
-          <p class="lede">Know who needs support months before placement season, not in the week interviews start.</p>
-          <dl class="facts">
-            <div><dt>Onboard</dt><dd>Upload one CSV with names, emails, programme and batch, then track who accepted.</dd></div>
-            <div><dt>Filter</dt><dd>By batch, role and readiness.</dd></div>
-            <div><dt>Assign</dt><dd>Create projects and give them to a batch.</dd></div>
-            <div><dt>Report</dt><dd>Download a readiness report for management.</dd></div>
-          </dl>
-        </div>
-        <div class="sheet" role="region" aria-label="Sample batch readiness view">
-          <div class="sheet__head"><strong>B.Tech IT, batch of 2027</strong><span>214 students, sample data</span></div>
-          <div class="dist" aria-hidden="true"><i style="flex:22;background:#E3DEFF"></i><i style="flex:61;background:#C9BEFF"></i><i style="flex:88;background:var(--lavender)"></i><i style="flex:43;background:var(--lavender-deep)"></i></div>
-          <div class="dist__labels"><span>Just starting 22</span><span>Building 61</span><span>Nearly there 88</span><span>Ready 43</span></div>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Student</th><th>Role</th><th class="hide-sm">Top gap</th><th class="num">Readiness</th></tr></thead>
-              <tbody id="batch-rows"></tbody>
-            </table>
+    <section class="sec alt" id="mirror">
+      <div class="in">
+        <h2 class="split">One mirror.<br><span class="g">Every next step.</span></h2>
+        <p class="lead">What a student sees after signing in through their college. Sample data; the readiness scoring method is not final.</p>
+        <div class="bento reveal-group">
+          <div class="card s2 reveal">
+            <p class="card__k">Readiness, Full Stack</p>
+            <p class="num"><span class="count" data-to="62">62</span><sup>%</sup></p>
+            <p>You’re still building a few important skills for this role. REST APIs will move you the most right now.</p>
+            <div class="glow" aria-hidden="true"></div>
           </div>
-          <div class="sheet__head sheet__foot"><span>Bands are illustrative until the scoring method is agreed.</span><a class="btn btn--line btn--sm" href="#contact">Download report</a></div>
+          <div class="card s4 reveal">
+            <h3>Know exactly what to learn next.</h3>
+            <p>Every gap links to a topic on the roadmap, so students never have to guess.</p>
+            <div class="mini">
+              <div class="row">Git basics<span class="chip-s" style="background:var(--mint)">Done</span></div>
+              <div class="row">REST APIs<span class="chip-s" style="background:var(--sun)">Learning</span></div>
+              <div class="row">Testing<span class="chip-s" style="background:var(--coral)">Gap</span></div>
+              <div class="row row--muted">PHP<span class="chip-s chip-s--line">Skipped</span></div>
+              <div class="track" aria-hidden="true"><b class="grow" style="--w:.43"></b></div>
+            </div>
+          </div>
+          <div class="card s3 reveal">
+            <h3>Projects, <span class="g">reviewed by people.</span></h3>
+            <p>An AI overview comes first, then a developer reviews the GitHub project and leaves feedback the student can act on.</p>
+            <div class="mini">
+              <div class="row">Expense tracker API<span class="chip-s" style="background:var(--mint)">Reviewed</span></div>
+              <div class="row">Campus events app<span class="chip-s" style="background:var(--sun)">In review</span></div>
+              <div class="row">Portfolio site<span class="chip-s" style="background:#ECE8FF">Submitted</span></div>
+            </div>
+          </div>
+          <div class="card s3 reveal">
+            <h3>Jobs that fit, <span class="g">and why.</span></h3>
+            <p>Matched to role, skills and city, with a clear label for where the application goes.</p>
+            <div class="mini">
+              <div class="row">Junior Full Stack Developer<span class="chip-s" style="background:var(--lavender)">Apply on newname</span></div>
+              <div class="row">Trainee Web Developer<span class="chip-s chip-s--line">Company site ↗</span></div>
+              <div class="row row--note">Good fit: 5 of 7 skills. Missing REST APIs and testing.</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="recruiters">
-      <div class="container split split--center">
-        <div>
-          <h2 class="h2">For recruiters: freshers who can show their work.</h2>
-          <p class="lede">Search by role, skills, readiness, college and city. Every profile shows which projects a developer has reviewed, and you only see students who chose to share.</p>
-          <div class="actions"><a class="btn" href="#contact">Talk to us about hiring</a></div>
+    <section class="sec" id="colleges">
+      <div class="in">
+        <h2 class="split">For placement cells.<br><span class="g">Calm, clear, ready to report.</span></h2>
+        <div class="bento reveal-group">
+          <div class="card s4 reveal">
+            <h3>See every batch at a glance.</h3>
+            <p>Readiness by student, role and batch. Spot who needs support before placement season, not after.</p>
+            <div class="bars" role="img" aria-label="Sample: students per readiness band in one batch of 185. Bands 0 to 20: 12, 21 to 40: 31, 41 to 60: 58, 61 to 80: 44, 81 to 90: 26, 91 and above: 14.">
+              <i style="--h:.34;background:#ECE8FF"><span>12</span></i><i style="--h:.58;background:var(--sky)"><span>31</span></i><i style="--h:.92;background:var(--lavender)"><span>58</span></i><i style="--h:.74;background:var(--coral)"><span>44</span></i><i style="--h:.48;background:var(--sun)"><span>26</span></i><i style="--h:.3;background:var(--mint)"><span>14</span></i>
+            </div>
+            <div class="blabel" aria-hidden="true"><span>0–20</span><span>21–40</span><span>41–60</span><span>61–80</span><span>81–90</span><span>91+</span></div>
+            <p class="small">Sample batch of 185. Bands are illustrative.</p>
+          </div>
+          <div class="card s2 reveal">
+            <p class="num num--ink">1<sup>CSV</sup></p>
+            <h3>To onboard a whole batch.</h3>
+            <p>Upload names, emails, programme and batch. Track who has accepted the invite.</p>
+          </div>
+          <div class="card s3 reveal"><h3>Create and assign projects.</h3><p>Give a batch a real project and watch submissions and reviews come in.</p></div>
+          <div class="card s3 reveal"><h3>Reports for management.</h3><p>Download readiness reports filtered by batch, role and readiness.</p><div><a class="btn sm" href="#contact">Download sample report</a></div></div>
         </div>
-        <article class="candidate" aria-label="Sample candidate profile">
-          <div class="candidate__head"><strong>Aarav Sharma</strong><span>Full Stack, Delhi NCR</span></div>
-          <ul class="skills"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Git</li><li>REST APIs, learning</li></ul>
-          <div class="project"><span>Expense tracker API</span><em>Reviewed by a developer</em></div>
-          <div class="feedback"><b>Your feedback, shared with Aarav</b>Strong API structure. Add tests for the auth routes before the next round.</div>
-          <p class="sample">Sample profile.</p>
-        </article>
       </div>
     </section>
 
-    <section class="section" id="privacy">
-      <div class="container">
-        <h2 class="h2">Students decide who sees their profile.</h2>
-        <dl class="privacy">
-          <div><dt>Sharing with recruiters is opt-in</dt><dd>A profile only appears in recruiter search when the student turns sharing on.</dd></div>
-          <div><dt>Leaving the college link stops sharing</dt><dd>If a student leaves, their data is no longer shared with the college.</dd></div>
-          <div><dt>Each side sees what it needs</dt><dd>Placement cells see readiness and projects for their own students. Recruiters see shared profiles only.</dd></div>
-        </dl>
+    <section class="sec alt" id="recruiters">
+      <div class="in">
+        <h2 class="split">For recruiters.<br><span class="g">Freshers with proof, not promises.</span></h2>
+        <div class="bento reveal-group">
+          <div class="card s3 reveal"><h3>Discover ready freshers.</h3><p>Filter by role, skills, readiness, college and city. Only students who choose to share their profile appear.</p>
+            <div class="mini"><div class="row">Full Stack, Delhi NCR<span class="chip-s" style="background:#ECE8FF">42 students</span></div><div class="row">With reviewed projects<span class="chip-s" style="background:var(--mint)">28</span></div></div></div>
+          <div class="card s3 reveal"><h3>Shortlist and give feedback.</h3><p>Short feedback goes straight to the student and helps them improve. MoU partners can post jobs directly.</p>
+            <div class="mini"><div class="row">Aarav S., Full Stack<span class="chip-s" style="background:var(--lavender)">Shortlisted</span></div><div class="row row--note">“Strong API project. Work on test coverage.”</div></div></div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="container">
-      <h2 class="h2">Bring newname to your IT batch this semester.</h2>
-      <p>We’ll set up a pilot with your placement cell: upload the batch, invite students, and see readiness in the first week.</p>
-      <div class="actions">
-        <a class="btn" href="mailto:hello@newname.in">Book a demo</a>
-        <a class="btn btn--line" href="mailto:hello@newname.in">hello@newname.in</a>
+  <footer class="foot" id="contact">
+    <div class="in">
+      <div class="fhead"><h2>Contact us</h2><p>hello@newname.in</p></div>
+      <div class="fcols">
+        <div><b>Product</b><a href="#how">How it works</a><a href="#colleges">For colleges</a><a href="#recruiters">For recruiters</a></div>
+        <div><b>Colleges</b><a href="#contact">Partner with us</a><a href="#contact">Pricing</a></div>
+        <div><b>Social</b><span>LinkedIn</span><span>Instagram</span></div>
+        <div class="cta"><b>Bring the career mirror to your students.</b><div><a class="btn sm" href="mailto:hello@newname.in">Book a demo</a></div></div>
       </div>
-      <div class="footer-row">
-        <nav aria-label="Footer"><a href="#how">How it works</a><a href="#colleges">For colleges</a><a href="#recruiters">For recruiters</a><a href="#privacy">Privacy</a></nav>
-        <span>First draft. Name, logo, email and data are placeholders.</span>
-      </div>
+      <p class="word" aria-hidden="true"><span>newname</span><i>.</i></p>
+      <div class="legal"><span>First draft. Name, email, logo and data are placeholders.</span><span>Privacy · Terms</span></div>
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
   <script src="js/main.js"></script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <script type="module" src="js/mirror3d.js"></script>
 </body>
 </html>
