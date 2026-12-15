@@ -5,7 +5,7 @@ html { scroll-padding-top: 80px; }
 body {
   background: var(--soft);
   color: var(--text);
-  font: 16px/1.6 "Urbanist", system-ui, sans-serif;
+  font: 16px/1.6 "Figtree", system-ui, sans-serif;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
