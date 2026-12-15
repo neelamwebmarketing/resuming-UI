@@ -1,6 +1,6 @@
-/* Hallmark · shape: Pinned story, one sample record changing on a stage while four chapters scroll past · genre: modern-minimal · theme: custom · job: sign up · idea: "the page is one student's career mirror changing as they act, then read again by the college and the recruiter" · vibe: "notice-board green stage, quiet exact type"
- * paper: #FDFDFE · accent: #5F4AC6 · display: Clash Grotesk · body: Switzer · hero: Poster, the headline at poster scale with the lede and actions on its baseline, the lavender stage rising under the fold · nav: edge-aligned wordmark, three section links, one quiet action · footer: one line, wordmark, purpose and data note · imagery: the product built as sample UI on the story stage, none photographed · signature: the mirror stage, where a gap clears, a project gets reviewed and a recruiter shortlists as you scroll
- * axes: light/grotesk-sans/chromatic-green · posture: committed, notice-board green drenches the story band and lilac tints the readers band; pink, sun and mint only as gap, learning and done · motion: GSAP ScrollTrigger drives the stage, because the timeline is the product · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · shape: Pinned story, one sample record changing on a stage while four chapters scroll past · genre: modern-minimal · theme: custom · job: sign up · idea: "the page is one student's career mirror changing as they act, then read again by the college and the recruiter" · vibe: "pine stage, one cobalt signal, quiet exact type"
+ * paper: #FDFDFE · accent: #3E5BFF · display: Clash Grotesk · body: Switzer · hero: Poster, the headline at poster scale with the lede and actions on its baseline, the lavender stage rising under the fold · nav: edge-aligned wordmark, three section links, one quiet action · footer: one line, wordmark, purpose and data note · imagery: the product built as sample UI on the story stage, none photographed · signature: the mirror stage, where a gap clears, a project gets reviewed and a recruiter shortlists as you scroll
+ * axes: light/grotesk-sans/chromatic-green · posture: committed, pine drenches the story band and a cobalt tint carries the readers band; cobalt is the one signal; magenta, butter and leaf only as gap, learning and done · motion: GSAP ScrollTrigger drives the stage, because the timeline is the product · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: H, four chapter heads compete with the stage; the stage holds the only display numeral and the active row takes the one ring */
 /* Hallmark · dismissed 58 · the 85 words in the readers window include two sample tables of three rows each, read as data, not prose */
 @import url("./tokens.css");
@@ -40,7 +40,7 @@
 .tag--done { background: var(--color-done); }
 .bar { position: relative; height: 10px; border-radius: var(--radius-pill); background: var(--color-paper-3); overflow: hidden; }
 .bar--lg { height: 14px; }
-.bar__fill { position: absolute; inset: 0; background: var(--color-lilac); border-radius: inherit; transform-origin: left center; transform: scaleX(var(--w, 0)); transition: transform var(--dur-long) var(--ease-out); }
+.bar__fill { position: absolute; inset: 0; background: var(--color-signal); border-radius: inherit; transform-origin: left center; transform: scaleX(var(--w, 0)); transition: transform var(--dur-long) var(--ease-out); }
 .num { font-variant-numeric: tabular-nums; }
 .code { font-family: var(--font-code); font-size: var(--text-sm); overflow-wrap: anywhere; }
 .sec { padding-block: var(--section-gap) 0; }
@@ -74,7 +74,7 @@
 .stage__num { font: 600 clamp(5rem, 7vw + 1rem, 9rem)/0.82 var(--font-display); letter-spacing: -0.045em; min-width: 2ch; }
 .stage__scoreside { display: grid; gap: var(--space-sm); padding-bottom: var(--space-xs); }
 .bar--stage { height: 18px; }
-.bar--stage .bar__fill { background: var(--color-lilac); }
+.bar--stage .bar__fill { background: var(--color-signal); }
 .stage__rows { margin: 0; padding: 0; list-style: none; }
 .srow { display: grid; grid-template-columns: minmax(0, 7rem) minmax(0, 1fr); gap: var(--space-md); align-items: center; padding: var(--space-md) var(--space-lg); margin-inline: calc(-1 * var(--space-lg)); border-top: 1px solid var(--color-rule); border-radius: var(--radius-inner); }
 .srow__val { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-md); }
@@ -82,7 +82,7 @@
 .gaps { display: grid; gap: var(--space-xs); justify-items: start; }
 .gap { display: inline-flex; align-items: center; gap: var(--space-xs); font-weight: 600; }
 .tag--quiet { background: var(--color-paper-3); color: var(--color-ink-2); }
-.tag--now { background: var(--color-lilac); }
+.tag--now { background: var(--color-signal); color: var(--color-accent-ink); }
 .stage [data-zone] { box-shadow: inset 0 0 0 2px transparent; transition: box-shadow var(--dur-long) var(--ease-out), background-color var(--dur-long) var(--ease-out); }
 .stage [data-zone].is-lit { box-shadow: inset 0 0 0 2px var(--color-accent); background: var(--color-paper-2); }
 .stage__cap { font-size: var(--text-sm); color: var(--color-muted); }
@@ -132,7 +132,7 @@
 .panel:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; }
 .panel__lede { font-size: var(--text-lead); color: var(--color-ink-2); }
 .grid-table { width: 100%; margin-top: var(--space-lg); border-collapse: collapse; }
-.grid-table th, .grid-table td { padding: var(--space-md) var(--space-md) var(--space-md) 0; text-align: left; border-bottom: 1px solid color-mix(in oklab, var(--color-lilac) 45%, transparent); }
+.grid-table th, .grid-table td { padding: var(--space-md) var(--space-md) var(--space-md) 0; text-align: left; border-bottom: 1px solid color-mix(in oklab, var(--color-signal) 22%, transparent); }
 .grid-table thead th { font-size: var(--text-sm); font-weight: 400; color: var(--color-ink-2); white-space: nowrap; }
 .grid-table tbody th { font-weight: 600; }
 .grid-table tbody td { font-size: var(--text-lg); }
@@ -200,7 +200,7 @@
   .gaps .gap:nth-child(n+2) { display: none; }
   .chapter { min-height: 62svh; align-content: end; padding-block: var(--space-2xl); }
   .grid-table thead { display: none; }
-  .grid-table tr { display: grid; gap: var(--space-2xs); padding-block: var(--space-md); border-bottom: 1px solid color-mix(in oklab, var(--color-lilac) 45%, transparent); }
+  .grid-table tr { display: grid; gap: var(--space-2xs); padding-block: var(--space-md); border-bottom: 1px solid color-mix(in oklab, var(--color-signal) 22%, transparent); }
   .sec--ink .grid-table tr { border-bottom-color: var(--color-on-ink-rule); }
   .grid-table th, .grid-table td { padding: 0; border: 0; }
   .grid-table td { display: flex; justify-content: space-between; gap: var(--space-md); }

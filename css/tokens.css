@@ -1,24 +1,25 @@
 /* Brand colour tokens — working palette (provisional until name and logo are final).
-   Brights carry ink text only. Palette: Notice board + lilac. Readiness uses lilac, never red/amber/green. */
+   Brights carry ink text only. Palette: Pine + cobalt. Readiness uses cobalt, never red/amber/green. */
 
 :root {
   /* Core */
-  --ink: #0E231C;
+  --ink: #0B1F1A;
   --white: #FFFFFF;
-  --mist: #F7F7FA;
-  --hairline: #E4E2EE;
-  --muted: #55605D;
+  --mist: #F5F7F6;
+  --hairline: #DCE3E0;
+  --muted: #56635E;
 
   /* Signature and supporting */
-  --board: #1D4A3A;       /* brand: growth, the college notice board */
-  --board-deep: #00261A;
-  --lilac: #B8A8FF;       /* signal: "you", score, highlights (fill only, ink text) */
-  --lilac-deep: #5F4AC6;  /* links and focus on light */
-  --pink: #FF7EB0;        /* skill gaps (always with a label) */
-  --sun: #FFD24A;           /* learning, in progress, streaks */
-  --mint: #6FDCA6;          /* done, reviewed */
-  --board-soft: #97B2A6;  /* data visualisation */
-  --grey-head: #7E8784;     /* second line of two-tone headings (large text) */
+  --pine: #133B30;        /* brand: growth, the college notice board */
+  --pine-deep: #01261D;
+  --cobalt: #3E5BFF;      /* signal: "you", score, links, highlights (white text on it) */
+  --cobalt-soft: #CCDAFF; /* soft cobalt fill for chips (ink text) */
+  --cobalt-deep: #3148DD; /* hover on cobalt */
+  --magenta: #E8479B;     /* skill gaps (always with a label) */
+  --butter: #FFE27A;           /* learning, in progress, streaks */
+  --leaf: #57CF8D;          /* done, reviewed */
+  --pine-soft: #9BB1A9;   /* data visualisation */
+  --grey-head: #7D8783;     /* second line of two-tone headings (large text) */
 
   /* Status (always with an icon and words) */
   --success: #177A41;
@@ -26,10 +27,10 @@
   --error: #C8312B;
 
   /* Dark base */
-  --night: #08140F;
-  --night-surface: #172520;
-  --night-text: #F0F1F4;
-  --night-muted: #9DA3A5;
+  --night: #07130F;
+  --night-surface: #16241F;
+  --night-text: #EEF2F0;
+  --night-muted: #9AA7A2;
 
   /* Semantic — light mode */
   --bg: var(--white);
@@ -38,12 +39,12 @@
   --text: var(--ink);
   --text-muted: var(--muted);
   --line: var(--hairline);
-  --line-strong: #C6C8CF;
-  --link: var(--lilac-deep);
-  --btn-bg: var(--board);
+  --line-strong: #C2CCC8;
+  --link: var(--cobalt);
+  --btn-bg: var(--pine);
   --btn-text: var(--white);
   --on-bright: var(--ink);
-  --inverse-bg: var(--board);
+  --inverse-bg: var(--pine);
   --inverse-text: var(--white);
   --inverse-muted: #C4D2CC;
 
@@ -59,9 +60,9 @@
     --text-muted: var(--night-muted);
     --line: rgba(255, 255, 255, .12);
     --line-strong: rgba(255, 255, 255, .28);
-    --link: var(--lilac);
-    --btn-bg: var(--lilac);
-    --btn-text: var(--ink);
+    --link: var(--cobalt);
+    --btn-bg: var(--cobalt);
+    --btn-text: var(--white);
     --inverse-bg: var(--night-surface);
     --inverse-text: var(--night-text);
     --inverse-muted: var(--night-muted);
@@ -80,9 +81,9 @@
   --text-muted: var(--night-muted);
   --line: rgba(255, 255, 255, .12);
   --line-strong: rgba(255, 255, 255, .28);
-  --link: var(--lilac);
-  --btn-bg: var(--lilac);
-  --btn-text: var(--ink);
+  --link: var(--cobalt);
+  --btn-bg: var(--cobalt);
+  --btn-text: var(--white);
   --inverse-bg: var(--night-surface);
   --inverse-text: var(--night-text);
   --inverse-muted: var(--night-muted);
