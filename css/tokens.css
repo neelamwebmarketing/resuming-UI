@@ -1,22 +1,24 @@
 /* Brand colour tokens — working palette (provisional until name and logo are final).
-   Brights carry ink text only. Readiness uses lavender, never red/amber/green. */
+   Brights carry ink text only. Palette: Notice board + lilac. Readiness uses lilac, never red/amber/green. */
 
 :root {
   /* Core */
-  --ink: #17142B;
+  --ink: #0E231C;
   --white: #FFFFFF;
-  --mist: #F6F5FA;
-  --hairline: #E7E5EE;
-  --muted: #5E5A6E;
+  --mist: #F7F7FA;
+  --hairline: #E4E2EE;
+  --muted: #55605D;
 
   /* Signature and supporting */
-  --lavender: #A594FF;      /* brand, "you", career mirror */
-  --lavender-deep: #5B47E0; /* links and focus on light */
-  --coral: #FF8A6B;         /* skill gaps */
-  --sun: #FFD04A;           /* learning, in progress, streaks */
-  --mint: #5ED69B;          /* done, reviewed */
-  --sky: #8FCBFF;           /* data visualisation only */
-  --grey-head: #8A85A3;     /* second line of two-tone headings (large text) */
+  --board: #1D4A3A;       /* brand: growth, the college notice board */
+  --board-deep: #00261A;
+  --lilac: #B8A8FF;       /* signal: "you", score, highlights (fill only, ink text) */
+  --lilac-deep: #5F4AC6;  /* links and focus on light */
+  --pink: #FF7EB0;        /* skill gaps (always with a label) */
+  --sun: #FFD24A;           /* learning, in progress, streaks */
+  --mint: #6FDCA6;          /* done, reviewed */
+  --board-soft: #97B2A6;  /* data visualisation */
+  --grey-head: #7E8784;     /* second line of two-tone headings (large text) */
 
   /* Status (always with an icon and words) */
   --success: #177A41;
@@ -24,10 +26,10 @@
   --error: #C8312B;
 
   /* Dark base */
-  --night: #100E1C;
-  --night-surface: #1B1830;
-  --night-text: #F3F1FA;
-  --night-muted: #A9A4BD;
+  --night: #08140F;
+  --night-surface: #172520;
+  --night-text: #F0F1F4;
+  --night-muted: #9DA3A5;
 
   /* Semantic — light mode */
   --bg: var(--white);
@@ -36,14 +38,14 @@
   --text: var(--ink);
   --text-muted: var(--muted);
   --line: var(--hairline);
-  --line-strong: #CFCBDA;
-  --link: var(--lavender-deep);
-  --btn-bg: var(--ink);
+  --line-strong: #C6C8CF;
+  --link: var(--lilac-deep);
+  --btn-bg: var(--board);
   --btn-text: var(--white);
   --on-bright: var(--ink);
-  --inverse-bg: var(--ink);
+  --inverse-bg: var(--board);
   --inverse-text: var(--white);
-  --inverse-muted: #BDB8CE;
+  --inverse-muted: #C4D2CC;
 
   color-scheme: light;
 }
@@ -57,8 +59,8 @@
     --text-muted: var(--night-muted);
     --line: rgba(255, 255, 255, .12);
     --line-strong: rgba(255, 255, 255, .28);
-    --link: var(--lavender);
-    --btn-bg: var(--lavender);
+    --link: var(--lilac);
+    --btn-bg: var(--lilac);
     --btn-text: var(--ink);
     --inverse-bg: var(--night-surface);
     --inverse-text: var(--night-text);
@@ -78,8 +80,8 @@
   --text-muted: var(--night-muted);
   --line: rgba(255, 255, 255, .12);
   --line-strong: rgba(255, 255, 255, .28);
-  --link: var(--lavender);
-  --btn-bg: var(--lavender);
+  --link: var(--lilac);
+  --btn-bg: var(--lilac);
   --btn-text: var(--ink);
   --inverse-bg: var(--night-surface);
   --inverse-text: var(--night-text);

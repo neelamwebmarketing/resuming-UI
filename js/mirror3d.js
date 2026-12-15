@@ -1,4 +1,4 @@
-// Footer brand moment. A small Three.js "mirror": the logo's two capsules — solid lavender (you)
+// Footer brand moment. A small Three.js "mirror": the logo's two capsules — solid lilac (you)
 // and glass (the role you are reaching for). Lightweight by design: one scene,
 // capped pixel ratio, renders only while visible, static for reduced motion.
 import * as THREE from 'three';
@@ -36,11 +36,11 @@ function init() {
 
   const geo = new THREE.CapsuleGeometry(0.56, 1.7, 16, 48);
   const solid = new THREE.Mesh(geo, new THREE.MeshPhysicalMaterial({
-    color: 0xA594FF, roughness: 0.32, metalness: 0, clearcoat: 0.8, clearcoatRoughness: 0.25,
+    color: 0xB8A8FF, roughness: 0.32, metalness: 0, clearcoat: 0.8, clearcoatRoughness: 0.25,
   }));
   const glass = new THREE.Mesh(geo, new THREE.MeshPhysicalMaterial({
     color: 0xffffff, roughness: 0.08, metalness: 0, transmission: 1, thickness: 1.1, ior: 1.45,
-    attenuationColor: new THREE.Color(0xB3A6FF), attenuationDistance: 0.9,
+    attenuationColor: new THREE.Color(0xC5B9FE), attenuationDistance: 0.9,
     iridescence: 0.4, iridescenceIOR: 1.3, envMapIntensity: 1.2,
   }));
   solid.position.set(-0.42, -0.08, -0.4);
@@ -89,7 +89,7 @@ function init() {
     group.rotation.x += ((target.y + Math.cos(t * 0.3) * 0.06) - group.rotation.x) * 0.05;
     group.position.y = Math.sin(t * 0.6) * 0.08;
     glass.rotation.y = Math.sin(t * 0.4) * 0.15;
-    // Scroll: the glass capsule (the role) slides over the lavender one (you).
+    // Scroll: the glass capsule (the role) slides over the lilac one (you).
     const p = Math.min(1, Math.max(0, window.__mirrorProgress || 0));
     gap += ((0.42 - p * 0.36) - gap) * 0.08;
     glass.position.x = gap;
