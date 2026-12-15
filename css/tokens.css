@@ -15,7 +15,9 @@
   --cobalt: #3E5BFF;      /* signal: "you", score, links, highlights (white text on it) */
   --cobalt-soft: #CCDAFF; /* soft cobalt fill for chips (ink text) */
   --cobalt-deep: #3148DD; /* hover on cobalt */
-  --magenta: #E8479B;     /* skill gaps (always with a label) */
+  --magenta: #FD74B6;     /* skill gaps: fills with ink text (6.8:1), always with a label */
+  --magenta-strong: #E8479B; /* gap marks without text: bars, dots, outlines */
+  --magenta-text: #A4246A;   /* magenta as text on white (6.9:1) */
   --butter: #FFE27A;           /* learning, in progress, streaks */
   --leaf: #57CF8D;          /* done, reviewed */
   --pine-soft: #9BB1A9;   /* data visualisation */

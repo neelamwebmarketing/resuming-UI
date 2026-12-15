@@ -157,7 +157,7 @@ a { color: inherit; }
 @media (max-width: 900px) { .bento { grid-template-columns: minmax(0, 1fr); } .s2, .s3, .s4 { grid-column: auto; } }
 
 .card .num { font-weight: 400; font-size: clamp(64px, 8vw, 104px); line-height: .95; letter-spacing: -.05em; color: var(--link); font-variant-numeric: tabular-nums; }
-.card .num sup { font-size: .32em; color: var(--magenta); letter-spacing: 0; margin-left: 4px; }
+.card .num sup { font-size: .32em; color: var(--magenta-text); letter-spacing: 0; margin-left: 4px; }
 .card .num--ink { color: var(--text); }
 .glow { position: absolute; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62, 91, 255, .35), transparent 65%); right: -60px; bottom: -80px; pointer-events: none; }
 

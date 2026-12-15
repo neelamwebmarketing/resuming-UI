@@ -13,7 +13,7 @@
   --color-rule: #DCE3E0;
   --color-accent: #3E5BFF; --color-accent-ink: #FFFFFF; --color-focus: #3E5BFF;
   --color-on-ink-2: #B3BDB9; --color-on-ink-rule: #2E3D38; --color-field: #E6EDFF; --color-signal: #3E5BFF; --color-brand: #133B30; --color-brand-hover: #24503F; --color-on-brand: #FFFFFF; --color-on-brand-2: #C4D2CC;
-  --color-gap: #E8479B; --color-learning: #FFE27A; --color-done: #57CF8D;
+  --color-gap: #FD74B6; --color-gap-strong: #E8479B; --color-learning: #FFE27A; --color-done: #57CF8D;
   --font-display: "Clash Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: "Switzer", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body); --font-code: ui-monospace, "SF Mono", Menlo, monospace;
   --radius-card: 14px; --radius-inner: 8px; --radius-stage: 28px; --radius-band: 40px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none; --shadow-stage: 0 24px 60px -24px oklch(15% 0.04 170 / 0.55); --shadow-tab: 0 1px 2px oklch(20% 0.03 170 / 0.08);
   --tracking-display: -0.025em;
